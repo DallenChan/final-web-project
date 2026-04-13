@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scratch Page | My Interests</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="scratch-body">
+
+  <div class="navbar-scratch">
+    <a href="index.html">Home</a>
+    <a href="app.html">Web App</a>
+    <a href="#favorites">Go to Favorites</a>
+    <a href="#video-section">Go to Video</a>
+  </div>
+
+  <div class="hero-box">
+    <h1>My Interests</h1>
+    <p>This page was built from scratch using HTML and CSS.</p>
+  </div>
+
+  <div class="content-box">
+    <h2>Things I Enjoy</h2>
+
+    <ul>
+      <li>Sports
+        <ol>
+          <li>Basketball</li>
+          <li>Watching competition</li>
+          <li>Improving skills</li>
+        </ol>
+      </li>
+      <li>Music
+        <ol>
+          <li>Piano</li>
+          <li>Listening to different genres</li>
+          <li>Learning new songs</li>
+        </ol>
+      </li>
+      <li>Entertainment
+        <ol>
+          <li>Anime</li>
+          <li>Video games</li>
+          <li>Story-driven shows</li>
+        </ol>
+      </li>
+    </ul>
+  </div>
+
+  <div class="content-box" id="favorites">
+    <h2>Favorite Image</h2>
+    <img 
+      src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1000&q=80" 
+      alt="Basketball image"
+      class="main-image"
+    >
+    <p>
+      Basketball is one of my favorite sports because it combines teamwork,
+      skill, and constant improvement.
+    </p>
+  </div>
+
+  <div class="content-box" id="video-section">
+    <h2>Embedded YouTube Video</h2>
+    <div class="video-wrapper">
+      <iframe 
+        src="https://www.youtube.com/embed/5qap5aO4i9A"
+        title="YouTube video player"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+
+  <div class="content-box">
+    <h2>Tableau Graph</h2>
+    <div class='tableauPlaceholder' id='viz1680000000001' style='position: relative'>
+      <noscript>
+        <a href='#'>
+          <img alt='Tableau Graph' src='https://public.tableau.com/static/images/RE/RegionalSampleWorkbook/College/1_rss.png' style='border: none' />
+        </a>
+      </noscript>
+      <object class='tableauViz' style='display:none;'>
+        <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+        <param name='embed_code_version' value='3' />
+        <param name='site_root' value='' />
+        <param name='name' value='RegionalSampleWorkbook/College' />
+        <param name='tabs' value='no' />
+        <param name='toolbar' value='yes' />
+        <param name='showVizHome' value='n' />
+      </object>
+    </div>
+  </div>
+
+  <div class="content-box">
+    <h2>On-Page Anchor</h2>
+    <p>Click this to jump back to the favorites section:</p>
+    <a href="#favorites" class="button-link">Jump to Favorites</a>
+  </div>
+
+  <script type='text/javascript'>
+    var divElement = document.getElementById('viz1680000000001');
+    var vizElement = divElement.getElementsByTagName('object')[0];
+    vizElement.style.width = '100%';
+    vizElement.style.height = '400px';
+    var scriptElement = document.createElement('script');
+    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+  </script>
+
+</body>
+</html>
